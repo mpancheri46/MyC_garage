@@ -1,0 +1,73 @@
+/* The service labels share one baseline, with room for the longer pickup name. */
+.hero-line-name {
+  color: #f4f4f5;
+  font-weight: 650;
+}
+
+.hero-text > .hero-button {
+  margin-block: 26px;
+  flex-shrink: 0;
+}
+
+.hero-text > .hero-benefits {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.hero-benefits {
+  position: relative;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  max-width: 540px;
+}
+
+.hero-pickup {
+  position: static;
+}
+
+.hero-benefits .hero-pickup-trigger,
+.hero-benefits > .hero-advice-link {
+  width: 100%;
+  min-height: 66px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 10px;
+}
+
+.hero-benefits .hero-benefit > svg:first-child {
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+}
+
+.hero-benefits .hero-benefit strong {
+  line-height: 1.2;
+}
+
+.hero-benefits .hero-pickup-map {
+  inset: auto auto 100% 0;
+  width: min(100%, 360px);
+}
+
+@media (max-width: 479px) {
+  .hero-benefits > .hero-advice-link > svg:last-child {
+    display: none;
+  }
+}
+
+@media (min-width: 900px) {
+  .hero-text > .hero-button {
+    margin-block: auto;
+  }
+}
+
+@media (min-width: 1050px) {
+
+  .hero-benefits .hero-pickup-trigger,
+  .hero-benefits > .hero-advice-link {
+    min-height: 72px;
+    padding: 12px;
+  }
+}

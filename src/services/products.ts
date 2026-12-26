@@ -46,8 +46,8 @@ function normalize(rows: string[][]): Product[] {
     const order = row.ORDEN?.trim() ? Number(row.ORDEN) : NaN
     const name = row.PRODUCTO?.trim() ?? ''
     const category = row.CATEGORIA?.trim() ?? ''
-    if (!name || !category || !Number.isFinite(price) || !Number.isFinite(order)) return null
-    return { id: row.ID?.trim() || `${category}-${name}`.toLowerCase().replace(/[^a-z0-9]+/g, '-'), category, name, presentation: row.PRESENTACION?.trim() ?? '', price, description: row.DESCRIPCION?.trim() ?? '', image: row.IMAGEN?.trim() ?? '', visible: yes(row.VISIBLE), featured: yes(row.DESTACADO), order }
+    if (!name || !category || !Number.isFinite(order)) return null
+    return { id: row.ID?.trim() || `${category}-${name}`.toLowerCase().replace(/[^a-z0-9]+/g, '-'), category, name, presentation: row.PRESENTACION?.trim() ?? '', price, brand: row.MARCA, usage: row.COMO_SE_USA, accent: row.ACENTO, includesNozzle: row.INCLUYE_PICO ? yes(row.INCLUYE_PICO) : undefined, description: row.DESCRIPCION?.trim() ?? '', image: row.IMAGEN?.trim() ?? '', visible: yes(row.VISIBLE), featured: yes(row.DESTACADO), order }
   }).filter((product): product is Product => product !== null && product.visible).sort((a, b) => a.order - b.order)
 }
 

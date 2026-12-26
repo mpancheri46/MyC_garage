@@ -8,6 +8,10 @@ export interface Product {
   image: string
   visible: boolean
   featured: boolean
+  brand?: string
+  usage?: string
+  includesNozzle?: boolean
+  accent?: string
   order: number
 }
 

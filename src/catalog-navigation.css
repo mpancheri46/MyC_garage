@@ -1,0 +1,66 @@
+:root {
+  --base: #111216;
+  --surface: #1a1b21;
+  --raised: #25262d;
+  --red: #d41c2e;
+  --red-hover: #b71828;
+  --text: #f2f2f0;
+  --secondary: #a4a6ad;
+  color: var(--text);
+  background: var(--base);
+}
+.site-shell :is(button, a.contact-whatsapp-link) { border-radius: 999px; }
+.site-shell :is(.top-note, .site-header, .main-nav, .main-nav a, .hero, .hero-visual, .hero-benefits, .hero-pickup-map, .hero-pickup-trigger, .hero-advice-link, .featured-section, .featured-tile, .contact-strip, .contact-mark, .contact-whatsapp-link, .site-footer, .consultation-drawer, .drawer-header, .drawer-footer, .consultation-row, .quantity-control, .icon-button, .outline-button, .primary-button, .whatsapp-button) {
+  border: 0;
+}
+.site-header::after { content: none; }
+.site-shell :is(.site-header, .main-nav, .top-note) { background: #000; }
+.site-shell .site-footer { background: var(--base); }
+.site-shell .main-nav a { font: 500 14px Inter, sans-serif; letter-spacing: normal; text-transform: none; }
+.site-shell .consultation-trigger { background: #25262d; }
+.consultation-trigger b { border-radius: 999px; background: var(--base); }
+.site-shell :is(.hero h1, .featured-tile b, .catalog-message h3, .contact-strip h2) { font-weight: 600; text-transform: none; }
+.hero-visual { border: 0; }
+.hero-text { background: transparent; }
+.hero-text > p, .site-shell :is(.top-note, .footer-copy, .footer-tagline, .hero-benefit small) { color: var(--secondary); }
+.hero-benefits .hero-benefit strong { font: 600 13px/1.25 Inter, sans-serif; text-transform: none; }
+.hero-benefits .hero-pickup-trigger, .hero-benefits > .hero-advice-link { border-radius: 12px; padding-inline: clamp(12px, 2vw, 20px); }
+.contact-strip { background: var(--surface); }
+.contact-mark, .consultation-row > .product-visual { border-radius: 16px; }
+
+.catalog-section { padding: 40px 0; background: #111216; }
+.catalog-section .content-section {
+  width: min(100%, 1440px);
+  margin-inline: auto;
+  padding-inline: clamp(16px, 3.125vw, 40px);
+}
+.catalog-workbench { display: grid; gap: 20px; }
+.catalog-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0; }
+.catalog-toolbar h2 { margin: 0; font: 600 44px/1 var(--heading); }
+.catalog-search { display: flex; align-items: center; gap: 12px; }
+.catalog-search .search-box { min-height: 44px; border: 0; border-radius: 999px; padding-inline: 16px; background: #1d1e24; }
+.catalog-search input { font-size: 14px; }
+.catalog-search .catalog-count { position: static; margin: 0; color: var(--secondary); }
+.catalog-categories .category-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.catalog-categories .category-chip {
+  display: inline-flex; justify-content: center; align-items: center; gap: 8px;
+  min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px;
+  background: #1d1e24; color: #f2f2f0; text-align: center;
+}
+.catalog-categories .category-chip:hover { background: #25262d; }
+.catalog-categories .category-chip-active, .catalog-categories .category-chip-active:hover { background: #d41c2e; }
+.catalog-categories .category-icon { width: 18px; height: 18px; flex: 0 0 18px; color: #f35a61; }
+.catalog-categories .category-chip-active .category-icon { color: inherit; }
+.category-chip .category-name { color: inherit; font: 500 14px Inter, sans-serif; letter-spacing: normal; text-transform: none; overflow-wrap: normal; }
+.catalog-results { margin-top: 36px; }
+
+@media (max-width: 599px) {
+  .catalog-section { padding-block: 28px; }
+  .catalog-toolbar { align-items: stretch; flex-direction: column; }
+  .catalog-search .search-box { flex: 1; }
+  .catalog-search input { font-size: 16px; }
+  .catalog-results { margin-top: 24px; }
+}
+.site-shell :is(.consultation-trigger, .featured-tile .product-visual, .featured-tile > .product-visual, .consultation-list, .contact-whatsapp-link) { border: 0; }
+.site-shell .featured-tile { border-radius: 24px; background: var(--surface); }
+.site-shell .featured-tile .product-visual { border-radius: 16px; }

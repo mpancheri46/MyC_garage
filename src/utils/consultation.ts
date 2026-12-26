@@ -5,6 +5,6 @@ export function refreshConsultationProducts(items: ConsultationItem[], products:
   const currentProducts = new Map(products.map((product) => [product.id, product]))
   return items.map((item) => {
     const product = currentProducts.get(item.product.id)
-    return product ? { ...item, product } : item
+    return product && Number.isFinite(product.price) && product.price >= 0 ? { ...item, product } : item
   })
 }

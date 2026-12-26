@@ -1,0 +1,74 @@
+.catalog-results .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.product-card, .product-card:hover, .product-card:focus-within {
+  position: relative; padding: 10px; border: 0;
+  border-radius: 24px; background: #1a1b21;
+}
+.product-card .product-visual {
+  flex: none; display: grid; place-items: center; height: 260px; aspect-ratio: auto;
+  padding: 10px; border-radius: 16px; background: #fafafa;
+}
+.product-card .product-visual img { width: 100%; height: 240px; padding: 0; background: transparent; object-fit: contain; }
+.product-card .visual-placeholder { border-radius: 12px; }
+.product-card .image-badge { z-index: 1; top: 18px; left: 18px; border: 0; border-radius: 999px; }
+.product-card .product-copy { padding: 16px 10px 8px; }
+.product-card h3 { margin: 0; }
+.product-card .product-name {
+  margin: 0; min-height: 0; font: 600 24px/1.15 var(--heading);
+  text-transform: none; overflow-wrap: anywhere;
+}
+.product-card .product-name::after { content: ""; position: absolute; inset: 0; border-radius: 24px; }
+.product-card .product-name:focus-visible { outline: 0; }
+.product-card .product-name:focus-visible::after { outline: 2px solid #f35a61; outline-offset: 3px; }
+.product-card .product-presentation { margin: 4px 0 0; padding: 0; font-size: 13px; color: #a4a6ad; }
+.product-card .product-bottom {
+  display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center;
+  justify-content: space-between; gap: 8px; padding: 0; border: 0; margin-top: auto;
+  padding-top: 16px;
+}
+.product-card .product-bottom > strong { color: #f2f2f0; font: 600 22px/1.15 var(--heading); white-space: normal; }
+.product-card .add-button {
+  position: relative; z-index: 1; width: 44px; height: 44px; min-height: 44px; flex: 0 0 44px; padding: 0;
+  display: grid; place-items: center; border: 0; border-radius: 999px; color: white; background: #d41c2e;
+}
+.product-card .add-button:hover { background: #b71828; }
+.product-card .add-button.is-added { background: #25262d; }
+.product-card .add-button.is-added svg { color: #f2f2f0; }
+.product-card .add-button svg { width: auto; }
+.hero-benefits :is(.hero-advice-link, .hero-pickup-trigger),
+.contact-strip > .contact-whatsapp-link { color: #f2f2f0; background: #25262d; border: 0; }
+.hero-benefits :is(.hero-advice-link, .hero-pickup-trigger) { background: #000; }
+.hero-benefits :is(.hero-advice-link, .hero-pickup-trigger):hover,
+.contact-strip > .contact-whatsapp-link:hover { background: #303138; }
+.hero-benefits :is(.hero-advice-link, .hero-pickup-trigger):hover { background: #101114; }
+
+@media (max-width: 1099px) { .catalog-results .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 819px) { .catalog-results .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 599px) { .catalog-results .product-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.site-shell .hero-text > .hero-button { border-radius: 12px; }
+
+.drawer-overlay { padding: clamp(8px, 2vw, 16px); }
+.drawer-overlay > .consultation-drawer {
+  min-height: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #17181d;
+}
+.consultation-drawer .drawer-header .icon-button,
+.consultation-drawer .quantity-control { background: #25262d; border-radius: 999px; }
+.consultation-drawer .drawer-header .icon-button:hover { background: #343640; }
+.drawer-header h2 span { border-radius: 999px; }
+.consultation-drawer .consultation-list { display: grid; align-content: start; gap: 10px; min-height: 0; }
+.consultation-drawer .consultation-row { padding: 12px; border-radius: 16px; background: #1d1e24; }
+.consultation-drawer .consultation-row > .product-visual,
+.consultation-drawer .consultation-row > .product-visual img { border: 0; background: #fafafa; }
+.consultation-drawer .consultation-row > .product-visual img { padding: 5px; }
+.consultation-drawer .drawer-footer { background: #17181d; }
+.consultation-drawer .consultation-total { border: 0; padding-bottom: 0; }
+.consultation-drawer .consultation-total > strong { color: var(--text); font: 600 26px/1.2 var(--heading); }
+.consultation-drawer .whatsapp-button { border-radius: 999px; font: 600 14px/1.2 Inter, sans-serif; letter-spacing: normal; text-transform: none; }
+
+@media (max-width: 479px) {
+  .consultation-drawer .consultation-list { padding-inline: 12px; }
+  .consultation-drawer .drawer-header, .consultation-drawer .drawer-footer { padding-inline: 16px; }
+}
