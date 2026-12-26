@@ -23,12 +23,13 @@
 .detail-meta { color: #a4a6ad; font-size: 13px; }
 .detail-copy h2 { font: 600 52px/1 var(--heading); margin: 8px 0 0; overflow-wrap: anywhere; }
 .detail-copy h3 { font: 600 25px/1.1 var(--heading); margin: 24px 0 0; }
-.detail-copy p { color: #c6c7cc; font-size: 16px; line-height: 1.65; margin: 20px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.detail-copy p { color: #c6c7cc; font-size: 16px; line-height: 1.65; margin: 12px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .detail-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; padding: 0; list-style: none; font-size: 13px; font-weight: 500; }
 .detail-pills li { padding: 9px 16px; border-radius: 999px; background: #25262d; }
 .detail-footer { position: relative; padding-top: 12px; }
+.detail-copy .detail-total { margin-top: 10px; }
 .detail-total { display: block; font: 600 32px/1.2 var(--heading); font-variant-numeric: tabular-nums; overflow: hidden; }
-.detail-order { display: flex; gap: 12px; margin-top: 16px; }
+.detail-order { display: flex; gap: 12px; }
 .detail-quantity { display: flex; align-items: center; flex: 0 0 auto; border-radius: 999px; background: #25262d; }
 .detail-quantity button { display: grid; place-items: center; width: 44px; height: 50px; border: 0; border-radius: 999px; background: transparent; }
 .detail-quantity output { min-width: 32px; text-align: center; font-weight: 500; font-variant-numeric: tabular-nums; }
@@ -46,7 +47,7 @@
   .detail-copy p { font-size: 14px; margin-top: 12px; }
   .detail-pills { margin-top: 12px; }
   .detail-total { font-size: 27px; }
-  .detail-order { margin-top: 10px; gap: 8px; }
+  .detail-order { gap: 8px; }
   .detail-add { font-size: 13px; gap: 5px; }
 }
 .price-odometer { display: inline-flex; align-items: center; line-height: 1.2; white-space: nowrap; }

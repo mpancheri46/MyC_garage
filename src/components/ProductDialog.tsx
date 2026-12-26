@@ -66,12 +66,12 @@ export function ProductDialog({ product, onClose, onAdd }: {
         <div className="detail-copy" tabIndex={0} aria-label="Información del producto">
           <div className="detail-meta">{displayCategory(product.category)} · {product.brand || catalogBrand}</div>
           <h2 id="detail-title">{displayLabel(product.name)}</h2>
+          <PriceOdometer total={hasPrice ? product.price * quantity : null} places={pricePlaces} />
           {product.description && <p>{product.description}</p>}
           {product.usage && <section><h3>Cómo se usa</h3><p>{product.usage}</p></section>}
           {pills.length > 0 && <ul className="detail-pills" aria-label="Presentación">{pills.map((pill, index) => <li key={index}>{pill}</li>)}</ul>}
         </div>
         <footer className="detail-footer">
-          <PriceOdometer total={hasPrice ? product.price * quantity : null} places={pricePlaces} />
           <div className="detail-order">
             <div className="detail-quantity" role="group" aria-label="Cantidad">
               <button type="button" aria-label="Disminuir cantidad" disabled={!hasPrice || quantity === 1} onClick={() => changeQuantity(-1)}><Minus size={17} /></button>
