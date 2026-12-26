@@ -128,7 +128,7 @@ export default function App() {
   }, [])
   useEffect(() => { localStorage.setItem(STORAGE_KEY, JSON.stringify(consultation)) }, [consultation])
 
-  const categories = useMemo(() => ['Todos', ...Array.from(new Set(products.map((product) => product.category))).sort((a, b) => a.localeCompare(b, 'es'))], [products])
+  const categories = useMemo(() => ['Todos', ...Array.from(new Set(products.map((product) => product.category)))], [products])
   const normalizedQuery = query.trim().toLocaleLowerCase('es')
   const filtered = useMemo(() => products.filter((product) => (activeCategory === 'Todos' || product.category === activeCategory) && (!normalizedQuery || [product.name, product.category, product.presentation].some((field) => field.toLocaleLowerCase('es').includes(normalizedQuery)))), [products, activeCategory, normalizedQuery])
   const featured = products.filter((product) => product.featured)
